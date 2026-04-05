@@ -1,0 +1,1 @@
+# raycast-note-plugin
